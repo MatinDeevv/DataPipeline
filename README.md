@@ -1,15 +1,15 @@
 <p align="center">
   <a href="https://github.com/MatinDeevv/DataPipeline">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=DataPipeline%20—%20MT5%20Dataset%20Pipeline&fontSize=55&fontColor=fff&animation=twinkling" width="100%"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=DataPipeline%20—%20MT5%20Dataset%20Pipeline&fontSize=60&fontColor=fff&animation=twinkling" width="100%"/>
   </a>
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![563 KB](https://img.shields.io/badge/563-KB-4A90E2?style=for-the-badge) ![MatinDeevv Portfolio](https://img.shields.io/badge/MatinDeevv-Portfolio-6366f1?style=for-the-badge)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-563KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
 </p>
 
 <p align="center">
-  <i>Tested truth-gated MT5 dataset pipeline with provenance and acceptance rules.</i>
+  <i>Tested truth-gated MT5 dataset pipeline with provenance & acceptance rules</i>
 </p>
 
 <p align="center">
@@ -18,40 +18,50 @@
 
 <p align="center">
 ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![pydantic](https://img.shields.io/badge/pydantic-2E86AB?style=for-the-badge) ![polars](https://img.shields.io/badge/polars-2E86AB?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge)
+![Batchfile](https://img.shields.io/badge/Batchfile-2E86AB?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
 </p>
-
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
 - [Overview](#overview)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [Project Health](#project-health)
-- [Roadmap](#roadmap)
-- [License](#license)
-
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#-tech-stack)
+- [🚀 Installation](#-installation)
+- [⚡ Quick Start](#-quick-start)
+- [📁 Project Structure](#-project-structure)
+- [📊 Project Health](#-project-health)
+- [🗺️ Roadmap](#-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
 ## 📖 Overview
 
-Tested truth-gated MT5 dataset pipeline with provenance and acceptance rules.
+A research-grade MT5 dataset pipeline with a real truth gate. Features catalog/compiler/truth/features/labels/state/storage modules, pydantic/polars typing, explicit acceptance thresholds, and 27 test files with real assertions.
 
-This repository is part of the MatinDeevv GitHub portfolio. It has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
+> This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
 ---
 
 ## ✨ Features
 
-- Truth gate with explicit acceptance thresholds
-- 27 test files with real assertions
-- catalog / compiler / truth / features / labels / state / storage
-- pydantic + polars typing
+### ✅ Truth gate
+Explicit acceptance thresholds (total>=80, coverage>=85, etc.)
+
+### ✅ 27 test files
+Real assertions throughout
+
+### ✅ Modular architecture
+catalog / compiler / truth / features / labels / state / storage
+
+### ✅ pydantic + polars
+Type-safe data processing
+
+### ✅ Provenance tracking
+Complete data lineage
 
 ---
 
@@ -67,7 +77,7 @@ This repository is part of the MatinDeevv GitHub portfolio. It has been professi
 
 ### Prerequisites
 
-Ensure you have the appropriate runtime installed for your platform.
+Ensure you have the appropriate runtime and build tools installed for your platform.
 
 ### From Source
 
@@ -155,10 +165,10 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=140&section=footer" width="100%"/>
 </p>
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
 </p>
