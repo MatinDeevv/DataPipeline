@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-563KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/563%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![mt5](https://img.shields.io/badge/mt5-2E86AB?style=flat-square) ![dataset-pipeline](https://img.shields.io/badge/dataset-pipeline-2E86AB?style=flat-square) ![truth-gate](https://img.shields.io/badge/truth-gate-2E86AB?style=flat-square) ![provenance](https://img.shields.io/badge/provenance-2E86AB?style=flat-square) ![quantitative-finance](https://img.shields.io/badge/quantitative-finance-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/mt5-2E86AB?style=flat-square" alt="mt5"> <img src="https://img.shields.io/badge/dataset-pipeline-2E86AB?style=flat-square" alt="dataset-pipeline"> <img src="https://img.shields.io/badge/truth-gate-2E86AB?style=flat-square" alt="truth-gate"> <img src="https://img.shields.io/badge/provenance-2E86AB?style=flat-square" alt="provenance"> <img src="https://img.shields.io/badge/quantitative-finance-2E86AB?style=flat-square" alt="quantitative-finance">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![pydantic](https://img.shields.io/badge/pydantic-2E86AB?style=for-the-badge) ![polars](https://img.shields.io/badge/polars-2E86AB?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge)
-![Batchfile](https://img.shields.io/badge/Batchfile-2E86AB?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/pydantic-2E86AB?style=for-the-badge" alt="pydantic"> <img src="https://img.shields.io/badge/polars-2E86AB?style=for-the-badge" alt="polars"> <img src="https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge" alt="pytest">
+<img src="https://img.shields.io/badge/Batchfile-2E86AB?style=for-the-badge" alt="Batchfile"> <img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-A research-grade MT5 dataset pipeline with a real truth gate. Features catalog/compiler/truth/features/labels/state/storage modules, pydantic/polars typing, explicit acceptance thresholds, and 27 test files with real assertions.
+A research-grade MT5 dataset pipeline with a real truth gate.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,28 +48,34 @@ A research-grade MT5 dataset pipeline with a real truth gate. Features catalog/c
 
 ## ✨ Features
 
-### ✅ Truth gate
-Explicit acceptance thresholds (total>=80, coverage>=85, etc.)
 
-### ✅ 27 test files
-Real assertions throughout
+<div class="feature-card">
+  <strong>✅ Truth gate</strong><br>
+  Explicit acceptance thresholds
+</div>
 
-### ✅ Modular architecture
-catalog / compiler / truth / features / labels / state / storage
+<div class="feature-card">
+  <strong>✅ 27 test files</strong><br>
+  Real assertions throughout
+</div>
 
-### ✅ pydantic + polars
-Type-safe data processing
+<div class="feature-card">
+  <strong>✅ Modular architecture</strong><br>
+  catalog / compiler / truth / features / labels / state / storage
+</div>
 
-### ✅ Provenance tracking
-Complete data lineage
+<div class="feature-card">
+  <strong>✅ pydantic + polars</strong><br>
+  Type-safe data processing
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![pydantic](https://img.shields.io/badge/pydantic-2E86AB?style=for-the-badge) ![polars](https://img.shields.io/badge/polars-2E86AB?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/pydantic-2E86AB?style=for-the-badge" alt="pydantic"> <img src="https://img.shields.io/badge/polars-2E86AB?style=for-the-badge" alt="polars"> <img src="https://img.shields.io/badge/pytest-2E86AB?style=for-the-badge" alt="pytest">
 
-![Batchfile](https://img.shields.io/badge/Batchfile-2E86AB?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Batchfile-2E86AB?style=for-the-badge" alt="Batchfile"> <img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 
 ---
 
@@ -170,5 +176,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
